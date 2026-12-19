@@ -1,11 +1,10 @@
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=200&section=header&text=About-me&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38)
-
+![Divider](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
 # Привет, я Никита 👋
 Я начинающий веб-разработчик. В будущем хочу заниматься разработкой веб-сайтов и расти как full-stack специалист. Сейчас обучаюсь сразу в двух направлениях — **фронтенд** и **бэкенд**, чтобы понимать, как всё работает от интерфейса до сервера.
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=200&section=header&text=Nikita&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38)
-
+![](https://komarev.com/ghpvc/?username=nikita17622&style=for-the-badge&color=667eea)
 ---
 
 ## 🛠 Технологии, которые я изучил и изучаю
