@@ -49,5 +49,15 @@
 - Telegram: @Nnki1 (https://t.me/Nnki1)
 
 ---
+[! [Typing SVG](https://readme-typing-
+svg.demolab.com?
+font=Fira+Code&size=24&pause=1000&color=6 67EEA&center=true&vCenter=true&width=600&
+1ines=Начинающий+веб-
+разработчик; Frontend+%2B+Backend; C%2B%2B+
+%/C+C/%23+%7C+JS+
+%7C+SCSS; Каждый+день+должен+быть+продукти
+вньм)](https://git.io/typing-svg)
+
+---
 
 > «Каждый день должен быть продуктивным — если день продуктивный, ты прожил его не зря.»
